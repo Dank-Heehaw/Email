@@ -4,28 +4,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>UPS Store #336 — Pride Month Printing</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
   <style type="text/css">
-  @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css');
   /* Minimal, email-safe helpers (MailerLite-friendly) */
   body { margin:0; padding:0; }
-  .fa-icon { font-size:16px; color:#ffffff; line-height:16px; }
   img { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; }
   table { border-collapse:collapse; }
   .container { width:560px; }
   .px { padding-left:32px; padding-right:32px; }
   .py { padding-top:28px; padding-bottom:28px; }
   .btn { display:inline-block; background:#FFD100; color:#1A1A2E; font-size:13px; font-weight:700; text-decoration:none; padding:10px 18px; border-radius:6px; }
-  .card { border:1.5px solid #e0e0e0; border-radius:10px; overflow:hidden; }
+  .card { border-collapse:separate !important; border-spacing:0; border:1.5px solid #b8b8b8; border-radius:10px; background:#ffffff; }
+  .cardImg { border-radius:10px 10px 0 0; overflow:hidden; line-height:0; font-size:0; }
+  .cardLabel { border-radius:0 0 10px 10px; }
   .swatch { width:8px; height:8px; border-radius:50%; display:inline-block; }
   @media only screen and (max-width:600px) {
     .container { width:100% !important; }
     .px { padding-left:16px !important; padding-right:16px !important; }
     .stack { display:block !important; width:100% !important; }
-    .stack td { display:block !important; width:100% !important; }
+    .stack > td { display:block !important; width:100% !important; }
+    .footerPad { padding:20px 16px !important; }
+    .footerCol { padding:0 0 16px 0 !important; }
+    .footerColLast { padding:0 !important; }
     .btn { display:block !important; width:100% !important; box-sizing:border-box !important; text-align:center !important; }
-    .btnWrap { padding-left:0 !important; padding-right:0 !important; }
-    .mockImg { height:auto !important; }
+    .btnWrap { padding:0 0 12px 0 !important; }
+    .btnWrapLast { padding:0 !important; }
+    .ctaPad { padding:20px 16px 32px 16px !important; }
+    .mockCell { padding:0 0 20px 0 !important; }
+    .mockCell .card { margin:0 auto !important; width:100% !important; }
+    .mockImg { height:220px !important; object-fit:cover !important; }
   }
   </style>
 </head>
@@ -74,15 +80,15 @@
             <div style="font-size:13px;font-weight:800;color:#1A1A2E;margin:0 0 10px 0;">Mockups</div>
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
               <tr class="stack">
-                <td class="stack" width="50%" valign="top" style="padding:0 6px 12px 0;">
-                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="card" style="border:1.5px solid #e0e0e0;border-radius:10px;overflow:hidden;">
+                <td class="stack mockCell" width="50%" valign="top" style="padding:0 6px 12px 0;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="card">
                     <tr>
-                      <td>
-                        <img class="mockImg" src="https://iili.io/BZdXNJS.md.png" width="260" style="display:block;width:100%;height:160px;object-fit:cover;" alt="Postcards Mockup">
+                      <td class="cardImg" style="padding:0;">
+                        <img class="mockImg" src="https://iili.io/BZdXNJS.md.png" width="260" style="display:block;width:100%;height:160px;object-fit:cover;border-radius:10px 10px 0 0;" alt="Postcards Mockup">
                       </td>
                     </tr>
                     <tr>
-                      <td style="padding:10px 12px;">
+                      <td class="cardLabel" style="padding:10px 12px;">
                         <span class="swatch" style="background:#E63946;"></span>
                         <span style="font-size:13px;font-weight:700;color:#222;margin-left:6px;">Postcards</span>
                       </td>
@@ -90,15 +96,15 @@
                   </table>
                 </td>
 
-                <td class="stack" width="50%" valign="top" style="padding:0 0 12px 6px;">
-                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="card" style="border:1.5px solid #e0e0e0;border-radius:10px;overflow:hidden;">
+                <td class="stack mockCell" width="50%" valign="top" style="padding:0 0 12px 6px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="card">
                     <tr>
-                      <td>
-                        <img class="mockImg" src="https://iili.io/BZdXh0l.md.png" width="260" style="display:block;width:100%;height:160px;object-fit:cover;" alt="Business Cards Mockup">
+                      <td class="cardImg" style="padding:0;">
+                        <img class="mockImg" src="https://iili.io/BZdXh0l.md.png" width="260" style="display:block;width:100%;height:160px;object-fit:cover;border-radius:10px 10px 0 0;" alt="Business Cards Mockup">
                       </td>
                     </tr>
                     <tr>
-                      <td style="padding:10px 12px;">
+                      <td class="cardLabel" style="padding:10px 12px;">
                         <span class="swatch" style="background:#3A86FF;"></span>
                         <span style="font-size:13px;font-weight:700;color:#222;margin-left:6px;">Business cards</span>
                       </td>
@@ -108,15 +114,15 @@
               </tr>
 
               <tr class="stack">
-                <td class="stack" width="50%" valign="top" style="padding:0 6px 12px 0;">
-                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="card" style="border:1.5px solid #e0e0e0;border-radius:10px;overflow:hidden;">
+                <td class="stack mockCell" width="50%" valign="top" style="padding:0 6px 12px 0;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="card">
                     <tr>
-                      <td>
-                        <img class="mockImg" src="https://iili.io/BZdXjg2.md.png" width="260" style="display:block;width:100%;height:160px;object-fit:cover;" alt="Merch Printing Mockup">
+                      <td class="cardImg" style="padding:0;">
+                        <img class="mockImg" src="https://iili.io/BZdXjg2.md.png" width="260" style="display:block;width:100%;height:160px;object-fit:cover;border-radius:10px 10px 0 0;" alt="Merch Printing Mockup">
                       </td>
                     </tr>
                     <tr>
-                      <td style="padding:10px 12px;">
+                      <td class="cardLabel" style="padding:10px 12px;">
                         <span class="swatch" style="background:#2CB67D;"></span>
                         <span style="font-size:13px;font-weight:700;color:#222;margin-left:6px;">Merch printing</span>
                       </td>
@@ -124,15 +130,15 @@
                   </table>
                 </td>
 
-                <td class="stack" width="50%" valign="top" style="padding:0 0 12px 6px;">
-                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="card" style="border:1.5px solid #e0e0e0;border-radius:10px;overflow:hidden;">
+                <td class="stack mockCell" width="50%" valign="top" style="padding:0 0 12px 6px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="card">
                     <tr>
-                      <td>
-                        <img class="mockImg" src="https://iili.io/BZdXkbe.md.png" width="260" style="display:block;width:100%;height:160px;object-fit:cover;" alt="Pop-up Banners Mockup">
+                      <td class="cardImg" style="padding:0;">
+                        <img class="mockImg" src="https://iili.io/BZdXkbe.md.png" width="260" style="display:block;width:100%;height:160px;object-fit:cover;border-radius:10px 10px 0 0;" alt="Pop-up Banners Mockup">
                       </td>
                     </tr>
                     <tr>
-                      <td style="padding:10px 12px;">
+                      <td class="cardLabel" style="padding:10px 12px;">
                         <span class="swatch" style="background:#7B2FBE;"></span>
                         <span style="font-size:13px;font-weight:700;color:#222;margin-left:6px;">Pop-up banners</span>
                       </td>
@@ -145,14 +151,14 @@
             <!-- CTA BOX -->
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#009CBD;border-radius:10px;margin-top:8px;">
               <tr>
-                <td style="padding:20px 24px;text-align:center;">
+                <td class="ctaPad" style="padding:20px 24px 32px 24px;text-align:center;">
                   <div style="font-size:12px;color:rgba(255,255,255,0.75);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;">Get a quote or order now</div>
                   <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center">
                     <tr class="stack">
                       <td class="btnWrap stack" style="padding:0 6px 0 0;">
                         <a class="btn" href="tel:4163638331">(416) 363-8331</a>
                       </td>
-                      <td class="btnWrap stack" style="padding:0 0 0 6px;">
+                      <td class="btnWrap btnWrapLast stack" style="padding:0 0 0 6px;">
                         <a class="btn" href="mailto:store336@theupsstore.ca">store336@theupsstore.ca</a>
                       </td>
                     </tr>
@@ -177,42 +183,42 @@
 
         <!-- FOOTER -->
         <tr>
-          <td style="background:#009CBD;padding:24px 32px;">
+          <td class="footerPad" style="background:#009CBD;padding:24px 32px;">
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-              <tr class="stack">
-                <td class="stack" valign="top" style="padding:0 12px 16px 0;">
+              <tr>
+                <td valign="top">
                   <div style="font-size:15px;font-weight:700;color:#ffffff;margin-bottom:6px;">UPS Store #336</div>
                   <div style="font-size:13px;color:rgba(255,255,255,0.85);margin-bottom:14px;line-height:1.5;">52 Church Street, Toronto<br>Canada</div>
-                  <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="left">
                     <tr>
-                      <td style="padding-right:8px;">
-                        <a href="https://www.instagram.com/tupss336" target="_blank" title="Instagram" style="text-decoration:none;display:block;width:32px;height:32px;background:rgba(255,255,255,0.2);border-radius:6px;">
-                          <table role="presentation" width="32" height="32" cellpadding="0" cellspacing="0" border="0">
+                      <td style="padding:0 10px 0 0;">
+                        <a href="https://www.instagram.com/tupss336" target="_blank" title="Instagram" style="text-decoration:none;display:block;">
+                          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="36" height="36" style="width:36px;height:36px;background:rgba(255,255,255,0.2);border-radius:6px;">
                             <tr>
-                              <td align="center" valign="middle" width="32" height="32" style="font-size:16px;line-height:16px;">
-                                <i class="fa-brands fa-instagram fa-icon" aria-hidden="true"></i>
+                              <td align="center" valign="middle" width="36" height="36" style="width:36px;height:36px;line-height:0;font-size:0;">
+                                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJUSURBVGhD7ZghUAMxEEUrkUgkEolEIpGVSGQlElmHRCIrK5FIJBKJrEQicX+Zf7OZ2W7TS/aaYsibOdNN/r/kkt00s1mn0+l0Ov8FEXkA8CFHAsAngCcROfXeByEiJwDevOGxALARkTP/HpMRkaURfwWwEJHrlg+AWwDPxmft32MyOiPDy/tYawA8pkE0WUr8lEbwzscPgdoAVpxtEbnU3y6M37XvE0ZEzpsKGgC8JGEmB/7W3K+5oMFmNABf/K25X1RQ2y91s38D+GEG49oGcOXacvNutN3C9K/2KxIR1DrxY9rvoJv0xPdNRPyqqBH0dUJn9FXTLwe1TplM41w62QxT4xeiRtDXiVwR0kHaPL/ybUiNX4iSINNfWjY1dcIN4sbHS35hSoJ6dhmWTW7mPfolUmF8y8RH/cKUBNPaj5R+APfa59vHSn5hSoJm+dz72D6oYzQvXGzUL8yYIDOJiVUfM7hvUqdMbdjrN4mSYKqm3As+tg8O1mhu1YSSX5iSINMhA/wz4mP70MPbUA98rOQXpiQoInMTX/q4h6lzrH3JL0yNoJlRbugHH0/w5TXdDl/MLx9S4xeiRlDP9V+pEYB3XefcrOw/T4PUOAc6nP89NX4hagV1EDxGjKJ/3Lcyj6XWr5qoIGc+d3Ohx+bRkyiJ+hU5RJDt9cmePHMc4peluWCB5n5WMHd6bE3zARCT+h59rDW8HzID2DonTcbmeb3UGt2IU9HLrTRZGx+fDD9rEv5D2iyfBD+nFqijwoJ41L2mN2c7d5stnrEC1+l0Op1Ojl8lrJvYMy3LKgAAAABJRU5ErkJggg==" width="20" height="20" alt="Instagram" style="display:block;border:0;margin:0 auto;">
                               </td>
                             </tr>
                           </table>
                         </a>
                       </td>
-                      <td style="padding-right:8px;">
-                        <a href="mailto:store336@theupsstore.ca" title="Email" style="text-decoration:none;display:block;width:32px;height:32px;background:rgba(255,255,255,0.2);border-radius:6px;">
-                          <table role="presentation" width="32" height="32" cellpadding="0" cellspacing="0" border="0">
+                      <td style="padding:0 10px 0 0;">
+                        <a href="mailto:store336@theupsstore.ca" title="Email" style="text-decoration:none;display:block;">
+                          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="36" height="36" style="width:36px;height:36px;background:rgba(255,255,255,0.2);border-radius:6px;">
                             <tr>
-                              <td align="center" valign="middle" width="32" height="32" style="font-size:16px;line-height:16px;">
-                                <i class="fa-solid fa-envelope fa-icon" aria-hidden="true"></i>
+                              <td align="center" valign="middle" width="36" height="36" style="width:36px;height:36px;line-height:0;font-size:0;">
+                                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGOSURBVGhD7ZevTkMxFIeRSCQSRVAEiUCgJlBIFBpDwiPwBuB4BASCJyBIJAkJwZAgkQgEhn2HlKxLd9bb2942W7KcL7nJXf98v3b3NHdbWzMMwzAMwzBWF+BblgTwC2zrNWUD7GrpogFO9bqyEZGtiPABGInIYesLuNN5rl2vK5twA8BrcP/s+vT4oYjIBvAY+N/9fcsNjICb4PNXlXyCiOwBH4H3XpXu8AxVQv8i4Az48Y3AhZ6XC3ASukTk0rXHcgfRJQL2gU/fAdyKyPrs7DTAVTDfPc1j39eVW0xKJCKbwJPvzD0XkXp/E5EdNaYzt4g+kfvWS85FrN7dhiLjkrnZ5IpyzkVXvcfIze2lRJQ6F6l6j1GSm6RUpM/FeDx+Uedkrt5jlOZ2MkSkz4Wnq95jDMmNUiMCzv1E4Fr3p6jJnaFWJCIHwJFu76M2d0ozUSHNcpuJCmmW20xUSLPcZqJCmuU2ExXSLFeJlkXVBtxLafrzYEn0vrmTTJ7C3P/XBV11izcMwzAMw1hx/gDp4mYf2tdmnQAAAABJRU5ErkJggg==" width="20" height="20" alt="Email" style="display:block;border:0;margin:0 auto;">
                               </td>
                             </tr>
                           </table>
                         </a>
                       </td>
-                      <td>
-                        <a href="https://www.theupsstore.ca/336/" target="_blank" title="Website" style="text-decoration:none;display:block;width:32px;height:32px;background:rgba(255,255,255,0.2);border-radius:6px;">
-                          <table role="presentation" width="32" height="32" cellpadding="0" cellspacing="0" border="0">
+                      <td style="padding:0;">
+                        <a href="https://www.theupsstore.ca/336/" target="_blank" title="Website" style="text-decoration:none;display:block;">
+                          <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="36" height="36" style="width:36px;height:36px;background:rgba(255,255,255,0.2);border-radius:6px;">
                             <tr>
-                              <td align="center" valign="middle" width="32" height="32" style="font-size:16px;line-height:16px;">
-                                <i class="fa-solid fa-link fa-icon" aria-hidden="true"></i>
+                              <td align="center" valign="middle" width="36" height="36" style="width:36px;height:36px;line-height:0;font-size:0;">
+                                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALZSURBVGhD7ZgvbFRBEMYrkchKHEhkZSWSoKpKJYakjgoECkgQNSSVlRAMskFVVlZWAY4G1QQDCdlvyGxmLt99995d6L33Gsj+kiZ9O/tndnf+7W1sNBqNRqPR+E8ws20AhwBOTQDwrZTy3swemtktHXujANgBcKlK9wHgCsC+zjM5ZnYHwJkqV0r5AOC3f5dSvgC44D6JtwPY0nknIczlipQ5d/NIGel539tc0bwlAIXG/QTwROcfFVYwFJgzB/9OObfHjdVNA/gsBzCNSYkSbssLJuCOHPKvHbIdUvpx3Fx+P9D+g5MLxskvKO8AeBd9zlTm+MZC/tHMNunbD2ZT+w+Gme3RafXabTq2K6gyx8wOch5X2P3EDyTGHGr/QfDYTU54rnKGTrRTmTj1qrCZvfA2MjtvH/4W3D7zyFbZavZL5boAcBJznfp316YGBcBxLHipMoU2cKCyBMBRzDdz9Mzgfb6zFpmMfCMqU2gDeypL2A+yjcOvmd2eH7EmNPHS6/WFqW/vBjicemiOtpmZmtk9HXNtRKlJAPBI9bg2AO7qAmMDYFf1WAua+G2UEp1/YhqvVU79ntOcu9HGPlBrqMGgHPBKZQopscwHWNn6PvDkSG3D5gKK2xcqU1KDZQUaJa5ZWKZQvVBDrQ2XERk1+qB+vREr6qBZzI9Mn0XikfZfG86Uq3LBKnOTsqTOJSa1rWMGIa89Fu6sRB2qWDs3KiX1lodp2lAtLUZBFvKCrTNbkr+cqMyhkqEWhdk/GDb6KPGrQiUUWdgEOeNC1eoK0vj97BvfndXr4Lhz0qJuLnNOnXJ3Sml328+3wq9Syieap/O2RkP8waOHK53xnJNZjeehfH2pOaWUH/l/mND0vxVJ4qkbcSUBPKW2N56RAXznvslkZtNHPPJrTP8bwpTGCZfXId61/rNifU52ETd0vOpFd+N4LR/F2TMAL8Mnxg2PjUaj0Wj8i/wBlVbYHQscEe4AAAAASUVORK5CYII=" width="20" height="20" alt="Website" style="display:block;border:0;margin:0 auto;">
                               </td>
                             </tr>
                           </table>
@@ -220,11 +226,6 @@
                       </td>
                     </tr>
                   </table>
-                </td>
-
-                <td class="stack" valign="top" style="padding:0 0 0 12px;">
-                  <p style="font-size:13px;color:rgba(255,255,255,0.85);line-height:1.6;margin:0 0 8px 0;">You received this email because you signed up on our website or made a purchase from us.</p>
-                  <a href="#" style="font-size:13px;color:#ffffff;text-decoration:underline;">Unsubscribe</a>
                 </td>
               </tr>
             </table>
